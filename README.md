@@ -1,0 +1,2 @@
+## About This Project
+This project is a website that generates a color palette with five colors given a seed color and color scheme mode. It interacts with The Color API. <a href="https://www.thecolorapi.com/">Click here to learn more about The Color API.</a>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- Get Inter Font from Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+        <!-- Link Font Awesome CDN -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+        <!-- Link CSS -->
+        <link rel="stylesheet" href="style.css">
+
+        <!-- Viewport meta tag -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <main>
+            <form id="color-scheme-form">
+                <div class="form-container grid-container">
+                    <label id="color-input-label" class="color-input-label" for="seed-color" tabindex="0">
+                        <div id="seed-color-background" class="seed-color-background">
+                            <input type="color" name="seed-color" id="seed-color" tabindex="-1">
+                        </div>
+                    </label> 
+
+                    <div id="color-scheme-select-container" class="color-scheme-select-container">
+                        <button id="select-color-scheme-btn" class="select-field flex-container" type="button">
+                            Monochrome <i class="fa-solid fa-chevron-down down-arrow"></i>
+                        </button>
+                        
+                        <div id="color-scheme-options-container" class="options-container hidden">
+                            <div class="select-input-radio">
+                                <input class="select-input hidden" name="color-scheme" type="radio" value="monochrome"
+                                id="monochrome-seed-color" checked>
+                                <label class="select-label flex-container" for="monochrome-seed-color" id="monochrome-color-label" tabindex="-1">
+                                    Monochrome <i class="fa-solid fa-check checkmark"></i>
+                                </label>
+                            </div>
+
+                            <div class="select-input-radio">
+                                <input class="select-input hidden" name="color-scheme" type="radio" value="monochrome-dark"
+                                id="monochrome-dark-seed-color">
+                                <label class="select-label flex-container" for="monochrome-dark-seed-color" id="monochrome-dark-color-label"
+                                tabindex="-1">Monochrome Dark</label>
+                            </div>
+
+                            <div class="select-input-radio">
+                                <input class="select-input hidden" name="color-scheme" type="radio" value="monochrome-light"
+                                id="monochrome-light-seed-color">
+                                <label class="select-label flex-container" for="monochrome-light-seed-color"
+                                id="monochrome-light-color-label" tabindex="-1">Monochrome Light</label>
+                            </div>
+
+                            <div class="select-input-radio">
+                                <input class="select-input hidden" name="color-scheme" type="radio" value="analogic" id="analogic-seed-color">
+                                <label class="select-label flex-container" for="analogic-seed-color" id="analogic-color-label" tabindex="-1">Analogic</label>
+                            </div>
+
+                            <div class="select-input-radio">
+                                <input class="select-input hidden" name="color-scheme" type="radio" value="complement" id="complement-seed-color">
+                                <label class="select-label flex-container" for="complement-seed-color" id="complement-color-label" tabindex="-1">Complement</label>
+                            </div>
+
+                            <div class="select-input-radio">
+                                <input class="select-input hidden" name="color-scheme" type="radio" value="analogic-complement"
+                                id="analogic-complement-seed-color">
+                                <label class="select-label flex-container" for="analogic-complement-seed-color" id="analogic-complement-color-label"
+                                tabindex="-1">Analogic Complement</label>
+                            </div>
+
+                            <div class="select-input-radio">
+                                <input class="select-input hidden" name="color-scheme" type="radio" value="triad" id="triad-seed-color">
+                                <label class="select-label flex-container" for="triad-seed-color" id="triad-color-label" tabindex="-1">Triad</label>
+                            </div>
+
+                            <div class="select-input-radio">
+                                <input class="select-input hidden" name="color-scheme" type="radio" value="quad" id="quad-seed-color">
+                                <label class="select-label flex-container" for="quad-seed-color" id="quad-color-label" tabindex="-1">Quad</label>
+                            </div>
+                        </div>                       
+                    </div>
+
+                    <button class="submit-btn" type="submit">Get color scheme</button>
+                </div>
+            </form>
+
+            <section class="color-scheme-section grid-container" id="color-scheme-section"></section>
+
+            <section class="color-scheme-labels-section grid-container" id="color-scheme-labels-section"></section>
+        </main>
+
+        <script src="index.js"></script>
+    </body>
+</html>
